@@ -1,6 +1,6 @@
 ## Hi, I'm Yashaswini Tarigonda 👋
 
-Software Engineer | MS Computer Science, George Mason University | AWS Solutions Architect – Associate
+Software Engineer | MS Computer Science, George Mason University
 
 - Nearly 3 years building and supporting software at Accenture (banking platform, Java) and Community Dreams Foundation (full-stack)
 - I like backend systems, cloud, and practical AI tools
