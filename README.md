@@ -3,7 +3,7 @@
 Software Engineer | MS Computer Science, George Mason University
 
 - Nearly 3 years building and supporting software at Accenture (banking platform, Java) and Community Dreams Foundation (full-stack)
-- I like backend systems, cloud, and practical AI tools
+- Build backend services and REST APIs with Java, Spring Boot and Python, deployed on AWS
 - Open to: Software Engineer, Backend, Full-Stack and Cloud roles
 
 ### Projects
